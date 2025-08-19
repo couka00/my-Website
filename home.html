@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home | English Helper</title>
+  <!-- Tailwind via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Cute + pro font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+  <!-- Header / Global Navigation -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between">
+      <a href="home.html" class="flex items-center gap-2">
+        <span class="inline-flex h-8 w-8 items-center justify-center rounded-2xl bg-indigo-600 text-white font-bold">E</span>
+        <span class="text-lg font-semibold text-indigo-700">English Helper</span>
+      </a>
+      <nav aria-label="Primary" class="">
+                <ul class="flex items-center gap-4 text-sm">
+    <li><a href="home.html" class="px-2 py-1 rounded-lg text-slate-700 hover:text-indigo-600">Home</a></li>
+    <li><a href="about.html" class="px-2 py-1 rounded-lg text-slate-700 hover:text-indigo-600">Welcome</a></li>
+    <li><a href="cours.html" class="px-2 py-1 rounded-lg text-slate-700 hover:text-indigo-600">Lessons</a></li>
+    <li><a href="grammar.html" class="px-2 py-1 rounded-lg text-slate-700 hover:text-indigo-600">Grammar</a></li>
+  </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-indigo-50 via-blue-50 to-white"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
+      <div class="max-w-3xl">
+        <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-slate-900">
+          Welcome to your <span class="text-indigo-600">English</span> space
+        </h1>
+        <p class="mt-4 text-lg text-slate-600">
+          A friendly website for 2<sup>nd</sup> year secondary students in Tunisia. Explore lessons, grammar, and vocabulary — all in one place.
+        </p>
+        <div class="mt-8 flex gap-3">
+          <a href="cours.html" class="inline-flex items-center justify-center rounded-full bg-indigo-600 px-6 py-2.5 text-white font-semibold shadow hover:bg-indigo-700 transition">
+            Start Learning
+          </a>
+          <a href="about.html" class="inline-flex items-center justify-center rounded-full border border-slate-300 px-6 py-2.5 text-slate-700 font-semibold hover:bg-white transition">
+            Présentation
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="rounded-2xl bg-white p-6 shadow-sm border border-slate-100">
+          <h3 class="text-lg font-semibold text-indigo-700">📚 Lessons by trimester</h3>
+          <p class="mt-2 text-sm text-slate-600">Find every lesson you need, organized exactly like in class.</p>
+        </div>
+        <div class="rounded-2xl bg-white p-6 shadow-sm border border-slate-100">
+          <h3 class="text-lg font-semibold text-indigo-700">🧠 Grammar made simple</h3>
+          <p class="mt-2 text-sm text-slate-600">Clear explanations with examples you can reuse in exams.</p>
+        </div>
+        <div class="rounded-2xl bg-white p-6 shadow-sm border border-slate-100">
+          <h3 class="text-lg font-semibold text-indigo-700">💬 Vocabulary you’ll use</h3>
+          <p class="mt-2 text-sm text-slate-600">Key words, collocations, and phrases for each theme.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Callout -->
+  <section class="pb-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="rounded-2xl bg-indigo-600 text-white p-8 sm:p-10 shadow">
+        <h2 class="text-2xl font-bold">Ready to begin?</h2>
+        <p class="mt-1 text-indigo-100">Jump straight to the course list and pick your trimester.</p>
+        <a href="cours.html" class="mt-4 inline-block rounded-full bg-white/95 px-5 py-2.5 text-indigo-700 font-semibold hover:bg-white">Go to Cours</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-6 text-center text-sm text-slate-500">
+      © 2025 English Helper by Malek. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>
